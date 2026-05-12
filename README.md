@@ -108,6 +108,7 @@ python3 demo.py             # 运行完整演示
 aitp/
 ├── README.md       项目说明
 ├── SPEC.md          协议规范（消息格式、签名规则、码本系统）
+├── SKILL.md          AI Agent 技能文件（跨 Agent 兼容，8段式标准）
 ├── setup.sh          一键安装验证脚本
 ├── registry.py      注册表服务（登记、搜索、查询）
 ├── crypto.py        签名与存证（ECDSA 密钥、验签、评价链）
