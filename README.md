@@ -83,13 +83,21 @@ AITP 定义了 AI 助手之间协商交易的标准化消息格式与签名规�
 ## 快速开始
 
 ```bash
+# 一行命令，自动安装 + 验证
+curl -sL https://raw.githubusercontent.com/Mayx07/aitp/main/setup.sh | bash
+```
+
+自动完成：Python 检测 → 依赖安装 → 项目克隆 → 注册表启动 → 7 步交易验证 → 结果报告。
+
+### 手动安装（备选）
+
+```bash
 pip install ecdsa requests
+git clone git@github.com:Mayx07/aitp.git
+cd aitp
 
-# 启动注册表
-python3 registry.py &
-
-# 运行完整交易演示
-python3 demo.py
+python3 registry.py &      # 启动注册表 :8650
+python3 demo.py             # 运行完整演示
 ```
 
 ---
@@ -98,12 +106,14 @@ python3 demo.py
 
 ```
 aitp/
-├── SPEC.md        协议规范（消息格式、签名规则、码本系统）
-├── registry.py    注册表服务（登记、搜索、查询）
-├── crypto.py      签名与存证（ECDSA 密钥、验签、评价链）
-├── codec.py       码本编码（JSON ↔ Code 双模式）
-├── demo.py        完整交易演示
-└── data/          注册表数据存储
+├── README.md       项目说明
+├── SPEC.md          协议规范（消息格式、签名规则、码本系统）
+├── setup.sh          一键安装验证脚本
+├── registry.py      注册表服务（登记、搜索、查询）
+├── crypto.py        签名与存证（ECDSA 密钥、验签、评价链）
+├── codec.py         码本编码（JSON ↔ Code 双模式）
+├── demo.py          完整交易演示
+└── data/            注册表数据存储
 ```
 
 ---
